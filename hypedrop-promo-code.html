@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hypedrop Promo Code — THEMILKMAN</title>
+<meta name="description" content="Use code THEMILKMAN on Hypedrop for a 10% first deposit match, 5 free cases, and 5% off. One real code, no gimmicks.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #0a0c11;
+    --panel: #12151d;
+    --panel-2: #171b25;
+    --line: #262b38;
+    --gold: #f2b705;
+    --gold-dim: #8a6d0d;
+    --teal: #2dd4bf;
+    --text: #e9ebf1;
+    --muted: #8a8f9f;
+    --radius: 14px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background: radial-gradient(1200px 600px at 50% -10%, #171c28 0%, var(--bg) 55%) fixed;
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .display{ font-family: 'Sora', sans-serif; }
+  .mono{ font-family: 'JetBrains Mono', monospace; }
+
+  a{ color: inherit; }
+
+  .wrap{
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* NAV */
+  nav{
+    display:flex; align-items:center; justify-content:space-between;
+    padding: 22px 24px;
+    max-width: 780px;
+    margin: 0 auto;
+  }
+  .brand{
+    font-family:'Sora', sans-serif;
+    font-weight:800;
+    font-size: 17px;
+    letter-spacing: 0.01em;
+    display:flex; align-items:center; gap:8px;
+  }
+  .brand .dot{ width:8px; height:8px; border-radius:50%; background:var(--gold); box-shadow:0 0 12px var(--gold);}
+  .disclaimer-pill{
+    font-size:11px; color:var(--muted); border:1px solid var(--line);
+    padding:5px 10px; border-radius:999px;
+  }
+
+  /* HERO */
+  header.hero{
+    padding: 40px 0 8px;
+    text-align:center;
+  }
+  .eyebrow{
+    display:inline-block;
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--teal);
+    font-weight: 600;
+    margin-bottom: 18px;
+  }
+  h1{
+    font-size: clamp(30px, 6vw, 44px);
+    line-height: 1.08;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+  }
+  h1 span{ color: var(--gold); }
+  .sub{
+    color: var(--muted);
+    font-size: 16px;
+    max-width: 480px;
+    margin: 16px auto 0;
+  }
+
+  /* THE CARD — signature element: a rarity-style reveal card, like a case-opening item */
+  .card-stage{
+    display:flex; justify-content:center;
+    padding: 38px 0 8px;
+  }
+  .reveal-card{
+    position:relative;
+    width: 100%;
+    max-width: 420px;
+    background: linear-gradient(180deg, var(--panel-2), var(--panel));
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 28px 24px 24px;
+    overflow: hidden;
+    box-shadow: 0 30px 60px -30px rgba(0,0,0,0.7);
+  }
+  .reveal-card::before{
+    content:"";
+    position:absolute; top:0; left:0; right:0; height:4px;
+    background: linear-gradient(90deg, var(--gold), var(--teal), var(--gold));
+    background-size: 200% 100%;
+    animation: shimmer 3.5s linear infinite;
+  }
+  @keyframes shimmer{
+    to{ background-position: 200% 0; }
+  }
+  .rarity-tag{
+    font-size: 11px; letter-spacing:0.1em; text-transform:uppercase;
+    color: var(--gold); font-weight:700; margin-bottom: 14px;
+  }
+  .code-row{
+    display:flex; align-items:center; justify-content:space-between;
+    gap: 12px;
+    background: var(--bg);
+    border: 1px dashed var(--gold-dim);
+    border-radius: 10px;
+    padding: 16px 18px;
+  }
+  .code-text{
+    font-size: clamp(20px, 5vw, 26px);
+    font-weight:700;
+    letter-spacing: 0.06em;
+    color: var(--gold);
+  }
+  .copy-btn{
+    flex-shrink:0;
+    background: var(--gold);
+    color: #1a1300;
+    border:none;
+    font-family:'Sora', sans-serif;
+    font-weight:700;
+    font-size: 13px;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor:pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .copy-btn:hover{ transform: translateY(-1px); box-shadow: 0 8px 20px -8px rgba(242,183,5,0.5); }
+  .copy-btn:active{ transform: translateY(0); }
+  .copy-btn:focus-visible, .cta:focus-visible, .redeem-list a:focus-visible{
+    outline: 2px solid var(--teal); outline-offset: 3px;
+  }
+  .copied-msg{
+    font-size: 12px; color: var(--teal); margin-top: 10px; height: 14px;
+    opacity:0; transition: opacity 0.2s ease;
+  }
+  .copied-msg.show{ opacity:1; }
+
+  .cta{
+    display:block;
+    text-align:center;
+    margin-top: 22px;
+    background: var(--teal);
+    color: #04211d;
+    font-family:'Sora', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 14px 20px;
+    border-radius: 10px;
+    text-decoration:none;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .cta:hover{ transform: translateY(-1px); box-shadow: 0 10px 24px -10px rgba(45,212,191,0.5); }
+  .fine{
+    text-align:center; font-size:12px; color: var(--muted); margin-top:12px;
+  }
+
+  /* BENEFITS */
+  section.benefits{ padding: 56px 0 8px; }
+  .section-head{ text-align:center; margin-bottom: 28px; }
+  .section-head h2{
+    font-family:'Sora', sans-serif;
+    font-size: 24px; font-weight: 700;
+  }
+  .section-head p{ color: var(--muted); font-size: 14px; margin-top:6px; }
+
+  .benefit-grid{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+  }
+  .benefit{
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 20px 16px;
+  }
+  .benefit .num{
+    font-family:'JetBrains Mono', monospace;
+    font-size: 20px; font-weight:700; color: var(--gold);
+    display:block; margin-bottom: 10px;
+  }
+  .benefit h3{
+    font-family:'Sora', sans-serif;
+    font-size: 15px; font-weight:700; margin-bottom: 6px;
+  }
+  .benefit p{ font-size: 13px; color: var(--muted); }
+
+  @media (max-width: 620px){
+    .benefit-grid{ grid-template-columns: 1fr; }
+  }
+
+  /* HOW TO REDEEM */
+  section.howto{ padding: 56px 0 8px; }
+  .redeem-list{
+    list-style:none;
+    counter-reset: step;
+    display:flex; flex-direction:column; gap: 0;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow:hidden;
+  }
+  .redeem-list li{
+    counter-increment: step;
+    display:flex; align-items:flex-start; gap: 16px;
+    padding: 18px 20px;
+    background: var(--panel);
+  }
+  .redeem-list li + li{ border-top:1px solid var(--line); }
+  .redeem-list li::before{
+    content: counter(step);
+    font-family:'JetBrains Mono', monospace;
+    font-weight:700;
+    color: var(--bg);
+    background: var(--gold);
+    width: 26px; height:26px;
+    border-radius:50%;
+    display:flex; align-items:center; justify-content:center;
+    font-size: 13px;
+    flex-shrink:0;
+  }
+  .redeem-list strong{ display:block; font-size:14px; margin-bottom:2px; }
+  .redeem-list span{ font-size:13px; color: var(--muted); }
+
+  /* FAQ */
+  section.faq{ padding: 56px 0 8px; }
+  .faq-item{
+    border-bottom: 1px solid var(--line);
+    padding: 18px 0;
+  }
+  .faq-item h3{ font-size: 15px; font-weight:600; margin-bottom:6px; }
+  .faq-item p{ font-size: 13px; color: var(--muted); }
+
+  /* FOOTER */
+  footer{
+    margin-top: 64px;
+    border-top: 1px solid var(--line);
+    padding: 28px 0 40px;
+    text-align:center;
+  }
+  footer p{ font-size: 12px; color: var(--muted); max-width: 520px; margin: 0 auto 8px; }
+  footer .legal{ font-size:11px; color:#565b6a; margin-top:16px;}
+
+  @media (prefers-reduced-motion: reduce){
+    .reveal-card::before{ animation: none; }
+    .copy-btn, .cta{ transition:none; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="brand"><span class="dot"></span>DropCode</div>
+  <div class="disclaimer-pill">Independent guide · not affiliated with Hypedrop</div>
+</nav>
+
+<div class="wrap">
+
+  <header class="hero">
+    <span class="eyebrow">Verified · Updated August 2026</span>
+    <h1>The Hypedrop promo code<br>that actually works: <span>THEMILKMAN</span></h1>
+    <p class="sub">One code, three real perks. No fake list of "exclusive" codes that all secretly do the same thing — just this.</p>
+  </header>
+
+  <div class="card-stage">
+    <div class="reveal-card">
+      <div class="rarity-tag">★ Active code</div>
+      <div class="code-row">
+        <span class="code-text mono" id="codeText">THEMILKMAN</span>
+        <button class="copy-btn" id="copyBtn">Copy code</button>
+      </div>
+      <div class="copied-msg" id="copiedMsg">Copied to clipboard</div>
+      <a class="cta" href="https://hypedrop.com/r/THEMILKMAN" target="_blank" rel="noopener">Go to Hypedrop and enter it at signup →</a>
+      <p class="fine">Enter it in the promo code field during signup or in your account settings.</p>
+    </div>
+  </div>
+
+  <section class="benefits">
+    <div class="section-head">
+      <h2>What THEMILKMAN gets you</h2>
+      <p>All three apply together — this isn't a menu, it's one bundle.</p>
+    </div>
+    <div class="benefit-grid">
+      <div class="benefit">
+        <span class="num mono">10%</span>
+        <h3>First deposit match</h3>
+        <p>Your first deposit is topped up by 10% in bonus balance.</p>
+      </div>
+      <div class="benefit">
+        <span class="num mono">×5</span>
+        <h3>Free cases</h3>
+        <p>Five free case openings credited to your account after signup.</p>
+      </div>
+      <div class="benefit">
+        <span class="num mono">5%</span>
+        <h3>Purchase discount</h3>
+        <p>5% off site-wide purchases while the code is active on your account.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="howto">
+    <div class="section-head">
+      <h2>How to redeem it</h2>
+    </div>
+    <ol class="redeem-list">
+      <li>
+        <div>
+          <strong>Create a Hypedrop account</strong>
+          <span>Head to hypedrop.com and sign up if you haven't already.</span>
+        </div>
+      </li>
+      <li>
+        <div>
+          <strong>Enter THEMILKMAN</strong>
+          <span>Paste it into the promo code field during signup, or under Account → Promo Codes.</span>
+        </div>
+      </li>
+      <li>
+        <div>
+          <strong>Make your first deposit</strong>
+          <span>The 10% match and free cases apply once your first deposit clears.</span>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="faq">
+    <div class="section-head">
+      <h2>Good to know</h2>
+    </div>
+    <div class="faq-item">
+      <h3>Is this the only code I need?</h3>
+      <p>Yes. There's no separate code for the deposit match, the free cases, and the discount — THEMILKMAN covers all three.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Does it expire?</h3>
+      <p>Promo terms are set by Hypedrop and can change without notice. If the code stops working, check Hypedrop's own promotions page for the current offer.</p>
+    </div>
+    <div class="faq-item">
+      <h3>Who runs this page?</h3>
+      <p>DropCode is an independent code-sharing page and isn't affiliated with, endorsed by, or operated by Hypedrop.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Hypedrop is a third-party case-opening platform. Promo terms, odds, and eligibility are set by Hypedrop, not by this page. Please gamble responsibly and only spend what you can afford to lose.</p>
+    <p class="legal">© 2026 DropCode. Not affiliated with Hypedrop.</p>
+  </footer>
+
+</div>
+
+<script>
+  const btn = document.getElementById('copyBtn');
+  const msg = document.getElementById('copiedMsg');
+  btn.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText('THEMILKMAN');
+      msg.classList.add('show');
+      btn.textContent = 'Copied!';
+      setTimeout(() => { msg.classList.remove('show'); btn.textContent = 'Copy code'; }, 1800);
+    } catch (e) {
+      msg.textContent = 'Copy failed — select the code manually';
+      msg.classList.add('show');
+    }
+  });
+</script>
+
+</body>
+</html>
